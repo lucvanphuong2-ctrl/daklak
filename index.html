@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cà Phê Robusta Đắk Lắk – Vị Đắng "Hào Sảng" Của Đại Ngàn | Lục Văn Phương</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Thưởng thức cà phê Robusta Đắk Lắk đậm đà, được nuôi dưỡng bởi nắng gió và đất đỏ bazan. Thức quà nguyên bản từ thủ phủ cà phê Buôn Ma Thuột gửi người sành điệu.">
+    <meta name="keywords" content="cà phê đắk lắk, cà phê robusta, cà phê rang mộc, đặc sản tây nguyên, cà phê nguyên chất, lục văn phương">
+    <meta name="author" content="Lục Văn Phương">
+    
+    <!-- Open Graph for Social Media -->
+    <meta property="og:title" content="Cà Phê Robusta Đắk Lắk – Hơi Thở Của Đại Ngàn">
+    <meta property="og:description" content="Gói ghém chút nắng gió và hương đất đỏ bazan trong từng hạt cà phê rang mộc.">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1611162458324-a2286697acb7?q=80&w=1000&auto=format&fit=crop">
+
+    <!-- Fonts: Sử dụng font có chân (Serif) cho tiêu đề để tạo cảm giác kể chuyện -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,400;0,700;1,300&family=Mulish:wght@300;400;600&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <style>
+        :root {
+            --primary-color: #5D4037; /* Màu nâu cà phê đậm */
+            --secondary-color: #8D6E63; /* Màu nâu đất */
+            --accent-color: #D7CCC8; /* Màu be sáng */
+            --text-color: #3E2723; /* Màu chữ nâu đen */
+            --bg-color: #F5F5F5; /* Màu nền giấy cũ */
+            --white: #ffffff;
+            --success: #388E3C;
+        }
+
+        body {
+            font-family: 'Mulish', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.8;
+            margin: 0;
+            padding: 0;
+        }
+
+        h1, h2, h3, h4, blockquote {
+            font-family: 'Merriweather', serif;
+            color: var(--primary-color);
+        }
+
+        /* Header Navigation */
+        header {
+            background-color: var(--white);
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            padding: 0.8rem 0;
+        }
+
+        .nav-container {
+            max-width: 1000px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 20px;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--primary-color);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .logo img {
+            height: 50px;
+            width: auto;
+            border-radius: 5px; /* Bo góc nhẹ cho logo */
+            object-fit: contain;
+        }
+
+        /* Hero Image */
+        .hero-section {
+            width: 100%;
+            height: 60vh;
+            background-image: linear-gradient(rgba(62, 39, 35, 0.4), rgba(62, 39, 35, 0.6)), url('https://images.unsplash.com/photo-1587049352846-4a222e784d38?q=80&w=2080&auto=format&fit=crop');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed; /* Parallax effect */
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: var(--white);
+            padding: 0 20px;
+        }
+
+        .hero-text h1 {
+            color: var(--white);
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+
+        .hero-text p {
+            font-size: 1.2rem;
+            font-style: italic;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        /* Main Content */
+        .container {
+            max-width: 800px;
+            margin: -50px auto 50px;
+            background: var(--white);
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            position: relative;
+        }
+
+        .meta-info {
+            font-size: 0.9rem;
+            color: var(--secondary-color);
+            margin-bottom: 30px;
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            border-bottom: 1px solid #eee;
+            padding-bottom: 20px;
+        }
+
+        .meta-info span {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        .content p {
+            margin-bottom: 1.5rem;
+            font-size: 1.05rem;
+        }
+
+        /* Highlighted Text */
+        .highlight {
+            background: linear-gradient(120deg, #d7ccc8 0%, #d7ccc8 100%);
+            background-repeat: no-repeat;
+            background-size: 100% 0.3em;
+            background-position: 0 88%;
+            font-weight: bold;
+            color: var(--primary-color);
+        }
+
+        /* Blockquote Styling */
+        blockquote {
+            background-color: #FAFAFA;
+            border-left: 5px solid var(--primary-color);
+            margin: 2rem 0;
+            padding: 1.5rem 2rem;
+            font-style: italic;
+            color: #555;
+            position: relative;
+        }
+
+        blockquote::before {
+            content: "\201C";
+            font-family: serif;
+            font-size: 4rem;
+            color: var(--accent-color);
+            position: absolute;
+            top: -10px;
+            left: 10px;
+            opacity: 0.5;
+        }
+
+        /* Image Styling in post */
+        .post-image {
+            width: 100%;
+            border-radius: 4px;
+            margin: 2rem 0;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .caption {
+            text-align: center;
+            font-size: 0.9rem;
+            color: #777;
+            margin-top: -1.5rem;
+            margin-bottom: 2rem;
+            font-style: italic;
+        }
+
+        /* Product Box / CTA */
+        .product-card {
+            background-color: #fff8e1;
+            border: 2px dashed var(--secondary-color);
+            padding: 30px;
+            text-align: center;
+            margin: 40px 0;
+            border-radius: 12px;
+        }
+
+        .btn-buy {
+            background-color: var(--primary-color);
+            color: var(--white);
+            padding: 15px 30px;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            display: inline-block;
+            margin-top: 15px;
+            border: none;
+            cursor: pointer;
+            font-size: 1rem;
+        }
+
+        .btn-buy:hover {
+            background-color: #3E2723;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(93, 64, 55, 0.4);
+        }
+
+        /* List Styling */
+        ul.custom-list {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        ul.custom-list li {
+            position: relative;
+            padding-left: 30px;
+            margin-bottom: 10px;
+        }
+
+        ul.custom-list li::before {
+            content: "\f00c"; /* FontAwesome check */
+            font-family: "Font Awesome 6 Free";
+            font-weight: 900;
+            color: var(--primary-color);
+            position: absolute;
+            left: 0;
+            top: 2px;
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--primary-color);
+            color: var(--accent-color);
+            text-align: center;
+            padding: 40px 20px;
+            margin-top: 50px;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero-section {
+                height: 50vh;
+            }
+            .hero-text h1 {
+                font-size: 1.8rem;
+            }
+            .container {
+                margin: 0;
+                border-radius: 0;
+                padding: 20px;
+            }
+        }
+        
+        /* Toast Notification */
+        #toast {
+            visibility: hidden;
+            min-width: 250px;
+            margin-left: -125px;
+            background-color: #333;
+            color: #fff;
+            text-align: center;
+            border-radius: 2px;
+            padding: 16px;
+            position: fixed;
+            z-index: 1;
+            left: 50%;
+            bottom: 30px;
+            font-size: 17px;
+        }
+
+        #toast.show {
+            visibility: visible;
+            -webkit-animation: fadein 0.5s, fadeout 0.5s 2.5s;
+            animation: fadein 0.5s, fadeout 0.5s 2.5s;
+        }
+
+        @keyframes fadein {
+            from {bottom: 0; opacity: 0;}
+            to {bottom: 30px; opacity: 1;}
+        }
+
+        @keyframes fadeout {
+            from {bottom: 30px; opacity: 1;}
+            to {bottom: 0; opacity: 0;}
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <!-- Cập nhật Logo và Tên -->
+                <img src="https://postimg.cc/fVdjGKzN" alt="Logo Lục Văn Phương" onerror="this.style.display='none'; this.nextElementSibling.style.display='inline-block'">
+                <!-- Fallback icon nếu ảnh lỗi -->
+                <i class="fas fa-mug-hot" style="display:none; font-size: 1.5rem;"></i>
+                LỤC VĂN PHƯƠNG
+            </a>
+            <div class="social-links">
+                <a href="#" style="color: var(--primary-color); margin-left: 10px;"><i class="fab fa-facebook"></i></a>
+                <a href="#" style="color: var(--primary-color); margin-left: 10px;"><i class="fab fa-tiktok"></i></a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <div class="hero-section">
+        <div class="hero-text">
+            <h1>Cà Phê Robusta Đắk Lắk</h1>
+            <p>Vị đắng hào sảng của vùng đất đỏ Bazan</p>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="container">
+        
+        <!-- Meta Info -->
+        <div class="meta-info">
+            <span><i class="far fa-calendar-alt"></i> 11/12/2025</span>
+            <!-- Cập nhật tác giả -->
+            <span><i class="far fa-user"></i> Lục Văn Phương</span>
+            <span><i class="far fa-folder"></i> Chuyện Nhà Nông</span>
+        </div>
+
+        <div class="content">
+            <!-- Sapo -->
+            <p class="intro">
+                Ai đã từng một lần đặt chân lên mảnh đất <strong>Đắk Lắk</strong> đầy nắng và gió, chắc hẳn sẽ không thể quên được cái màu đất đỏ bazan bám đầy gấu quần, và cái mùi hương nồng nàn quyến rũ lan tỏa khắp các nẻo đường mỗi vụ thu hoạch về.
+            </p>
+            
+            <p>
+                Người Tây Nguyên chúng tôi có cái tính "ăn to nói lớn", sống hào sảng và chân thật như chính ly <span class="highlight">cà phê Robusta</span> vậy. Không cầu kỳ hoa mỹ, cà phê ở đây chinh phục người ta bằng cái vị đắng đót nơi đầu lưỡi nhưng lại ngọt hậu sâu lắng, uống một ngụm là tỉnh cả người, là nhớ mãi không quên.
+            </p>
+
+            <!-- Body 1 -->
+            <h2>Tại sao Cà phê Robusta Đắk Lắk lại "ngon danh bất hư truyền"?</h2>
+            
+            <img src="https://images.unsplash.com/photo-1511537632536-b74c2769373f?q=80&w=2070&auto=format&fit=crop" alt="Cà phê chín đỏ trên cây" class="post-image">
+            <p class="caption">Những hạt cà phê chín mọng được nuôi dưỡng bởi đất trời Tây Nguyên</p>
+
+            <h3>1. Được nuôi dưỡng từ "bầu sữa" Bazan</h3>
+            <p>
+                Cây cà phê ở Buôn Ma Thuột được cắm rễ sâu vào tầng đất đỏ bazan màu mỡ, được uống nguồn nước ngầm mát lành từ đại ngàn và tắm mình trong cái nắng gay gắt của mùa khô Tây Nguyên. Chính sự khắc nghiệt ấy đã tôi luyện nên những hạt <strong>cà phê Robusta</strong> rắn rỏi, hàm lượng caffeine cao và hương vị đậm đà đặc trưng mà không nơi nào có được.
+            </p>
+
+            <h3>2. Quy trình "từ nương rẫy đến ly cà phê"</h3>
+            <p>Người nông dân Đắk Lắk nâng niu cây cà phê như con cái trong nhà. Chúng tôi tuân thủ quy tắc:</p>
+            <ul class="custom-list">
+                <li><strong>Thu hái chọn lọc:</strong> Chỉ hái khi trái đã chín đỏ mọng (chín cherry) để hạt tích tụ đủ đường và dưỡng chất.</li>
+                <li><strong>Phơi nắng tự nhiên:</strong> Hạt cà phê được phơi trên giàn cao, hong khô bằng chính cái nắng gió của đại ngàn, giữ trọn hương vị.</li>
+                <li><strong>Rang mộc 100%:</strong> Đây là bí quyết sống còn. Không tẩm ướp bơ, bắp hay đậu nành. Khi xay ra, bột tơi xốp, thơm nức mũi.</li>
+            </ul>
+
+            <!-- Quote Block -->
+            <blockquote>
+                "Cà phê ngon không phải là cà phê đắt tiền nhất, mà là thứ cà phê khiến ta thấy bình yên nhất khi thưởng thức."
+            </blockquote>
+
+            <!-- Body 2 -->
+            <h2>Thưởng thức chuẩn "gu" người Ban Mê</h2>
+            <p>
+                Người Sài Gòn uống cà phê đá để giải khát, người Hà Nội nhâm nhi cà phê trứng, còn người Đắk Lắk uống cà phê để "sống chậm". Để cảm nhận hết cái hồn của cà phê Đắk Lắk, bạn hãy thử pha phin.
+            </p>
+
+            <img src="https://images.unsplash.com/photo-1621221768652-320c2242142e?q=80&w=1964&auto=format&fit=crop" alt="Pha cà phê phin truyền thống" class="post-image">
+            <p class="caption">Ly cà phê phin tí tách rơi - Nét văn hóa chậm rãi của người vùng cao</p>
+
+            <p>
+                Thêm chút sữa đặc Ông Thọ, khuấy đều cùng đá viên. Cái vị đắng hòa quyện với vị béo ngọt, hương thơm xộc lên mũi khiến bao mệt mỏi tan biến. Đó là lúc bạn thấy "ưng cái bụng" nhất!
+            </p>
+
+            <!-- CTA Section -->
+            <div class="product-card">
+                <i class="fas fa-gift" style="font-size: 2rem; color: var(--primary-color); margin-bottom: 10px;"></i>
+                <h3>Món Quà Từ Đại Ngàn</h3>
+                <p>Bạn muốn thử hương vị Robusta rang mộc chuẩn Buôn Ma Thuột?</p>
+                <p><strong>Ưu đãi: Giảm 10% cho đơn hàng đầu tiên</strong></p>
+                <button class="btn-buy" onclick="copyCode()">Sao chép mã: BANME10</button>
+                <br>
+                <small style="display:block; margin-top:10px; color:#777">*Nhấp để sao chép mã giảm giá</small>
+            </div>
+
+            <h2>Lời kết</h2>
+            <p>
+                Chúng tôi – những người con của buôn làng – vẫn ngày đêm miệt mài bên nương rẫy để giữ gìn hương vị cà phê nguyên bản nhất. Nếu bạn muốn tìm một thức uống đậm đà, mộc mạc và chân thật, thì <strong>Cà phê Robusta Đắk Lắk</strong> chính là câu trả lời.
+            </p>
+            <p>
+                Mời bạn ghé thăm gian hàng nhỏ của chúng tôi để mang chút "hương đồng gió nội" này về nhà nhé!
+            </p>
+
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <!-- Cập nhật Footer -->
+        <p>&copy; 2025 Lục Văn Phương. Gửi trọn tình yêu từ Buôn Ma Thuột.</p>
+        <div style="margin-top: 10px;">
+            <i class="fas fa-coffee"></i> <i class="fas fa-heart"></i> <i class="fas fa-leaf"></i>
+        </div>
+    </footer>
+
+    <!-- Toast UI -->
+    <div id="toast">Đã sao chép mã giảm giá: BANME10</div>
+
+    <script>
+        function copyCode() {
+            // Logic copy text
+            const code = "BANME10";
+            const el = document.createElement('textarea');
+            el.value = code;
+            document.body.appendChild(el);
+            el.select();
+            document.execCommand('copy');
+            document.body.removeChild(el);
+            
+            // Show toast notification
+            var x = document.getElementById("toast");
+            x.className = "show";
+            setTimeout(function(){ x.className = x.className.replace("show", ""); }, 3000);
+        }
+    </script>
+
+</body>
+</html>
